@@ -9,7 +9,7 @@
   "type": "module",
   "scripts": {
     "build": "tsc",
-    "start": "npx supergateway --stdio \"node dist/index.js\" --port $PORT --host 0.0.0.0 --outputTransport streamableHttp"",
+    "start": "npx supergateway --stdio \"node dist/index.js\" --port $PORT --host 0.0.0.0 --outputTransport streamableHttp",
     "prepare": "npm run build",
     "postinstall": "node scripts/postinstall.js",
     "install:claude": "node scripts/install-claude-code.js"
